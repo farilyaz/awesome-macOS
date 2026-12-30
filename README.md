@@ -390,6 +390,7 @@
 
 ## Command Line Utilities
 
+- [aheno](https://github.com/farilyaz/ahenobarbus) - Keeps a Mac responsive while several AI coding agents run builds and tests: heavy jobs take turns, and slow or pause when the Mac gets hot or runs out of memory. [![Open-Source Software][OSS Icon]](https://github.com/farilyaz/ahenobarbus) ![Freeware][Freeware Icon]
 - [Awesome macOS Command Line](https://github.com/herrbischoff/awesome-osx-command-line) - Use your macOS terminal shell to do awesome things.
 - [CleanMyMac CLI](https://github.com/MacPaw/cleanmymac-cli) - Clean Xcode, Docker, Homebrew, and developer caches, analyze storage, and reclaim disk space from the terminal.
 - [m-cli](https://github.com/rgcr/m-cli) -  Swiss Army Knife for macOS.
